@@ -68,7 +68,7 @@ export default function LandingPage() {
           href: "#pricing",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C77CBspDm63fKCH4ZrBBDWFYI6/uploaded-1775724778135-vehj7j6d.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C77CBspDm63fKCH4ZrBBDWFYI6/uploaded-1775724778135-vehj7j6d.png?_wi=1"
       imageAlt="PubliViral Logo"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -155,7 +155,7 @@ export default function LandingPage() {
           title: "Diseño Web",
           description: "Sitios modernos, rápidos y adaptados a dispositivos móviles.",
           tag: "Web",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C77CBspDm63fKCH4ZrBBDWFYI6/uploaded-1775724778135-vehj7j6d.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C77CBspDm63fKCH4ZrBBDWFYI6/uploaded-1775724778135-vehj7j6d.png?_wi=2",
           imageAlt: "User provided image",
         },
         {
@@ -171,7 +171,7 @@ export default function LandingPage() {
           title: "Copywriter",
           description: "Redacción creativa para captar clientes y potenciar ventas.",
           tag: "Marketing",
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-posing-outdoors_23-2151038668.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-posing-outdoors_23-2151038668.jpg?_wi=1",
           imageAlt: "smiling business professional portrait",
         },
         {
@@ -179,7 +179,7 @@ export default function LandingPage() {
           title: "Audio y Video",
           description: "Creación de piezas publicitarias impactantes en alta calidad.",
           tag: "Media",
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-sitting-by-table-cafe-with-laptop-computer-looking-away-while-holding-book-cup-coffee_171337-5594.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-sitting-by-table-cafe-with-laptop-computer-looking-away-while-holding-book-cup-coffee_171337-5594.jpg?_wi=1",
           imageAlt: "satisfied retail store owner portrait",
         },
         {
@@ -187,7 +187,7 @@ export default function LandingPage() {
           title: "Gestión Contable",
           description: "Certificación y asesoramiento contable para tu empresa.",
           tag: "Contable",
-          imageSrc: "http://img.b2bpic.net/free-photo/man-signs-documents-businessman-sitting-table-manager-working-office_1157-42012.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-signs-documents-businessman-sitting-table-manager-working-office_1157-42012.jpg?_wi=1",
           imageAlt: "young ambitious startup founder",
         },
       ]}
@@ -266,7 +266,7 @@ export default function LandingPage() {
           quote: "PubliViral transformó nuestra presencia online por completo.",
           name: "Marco Rossi",
           role: "Propietario",
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-posing-outdoors_23-2151038668.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-posing-outdoors_23-2151038668.jpg?_wi=2",
         },
         {
           id: "t2",
@@ -274,7 +274,7 @@ export default function LandingPage() {
           quote: "La experiencia en medios se nota en cada pieza publicitaria.",
           name: "Giulia Bianchi",
           role: "Directora",
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-sitting-by-table-cafe-with-laptop-computer-looking-away-while-holding-book-cup-coffee_171337-5594.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-sitting-by-table-cafe-with-laptop-computer-looking-away-while-holding-book-cup-coffee_171337-5594.jpg?_wi=2",
         },
         {
           id: "t3",
@@ -282,7 +282,7 @@ export default function LandingPage() {
           quote: "El plan Molise Activa es la mejor inversión para nuestra zona.",
           name: "Luca Verdi",
           role: "Emprendedor",
-          imageSrc: "http://img.b2bpic.net/free-photo/man-signs-documents-businessman-sitting-table-manager-working-office_1157-42012.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-signs-documents-businessman-sitting-table-manager-working-office_1157-42012.jpg?_wi=2",
         },
         {
           id: "t4",
