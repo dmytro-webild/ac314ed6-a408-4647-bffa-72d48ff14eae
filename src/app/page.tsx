@@ -46,7 +46,7 @@ export default function LandingPage() {
             title="PubliViral: Potencia tu Negocio en Campobasso"
             description="Expertos en marketing digital, diseño web y gestión de redes sociales. Más de 25 años de trayectoria comunicando historias, ahora llevando tu marca al siguiente nivel."
             buttons={[{ text: "Ver Planes", href: "#pricing" }]}
-            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C77CBspDm63fKCH4ZrBBDWFYI6/uploaded-1775724778135-vehj7j6d.png"
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C77CBspDm63fKCH4ZrBBDWFYI6/uploaded-1775724778135-vehj7j6d.png?_wi=1"
             imageAlt="PubliViral Logo"
             mediaAnimation="blur-reveal"
             avatars={[
@@ -86,11 +86,11 @@ export default function LandingPage() {
             textboxLayout="split"
             useInvertedBackground={true}
             features={[
-              { id: "s1", title: "Diseño Web", description: "Sitios modernos, rápidos y adaptados a dispositivos móviles.", tag: "Web", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C77CBspDm63fKCH4ZrBBDWFYI6/uploaded-1775724778135-vehj7j6d.png", imageAlt: "User provided image" },
+              { id: "s1", title: "Diseño Web", description: "Sitios modernos, rápidos y adaptados a dispositivos móviles.", tag: "Web", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C77CBspDm63fKCH4ZrBBDWFYI6/uploaded-1775724778135-vehj7j6d.png?_wi=2", imageAlt: "User provided image" },
               { id: "s2", title: "Community Manager", description: "Estrategia de redes sociales, gestión de comunidad y engagement.", tag: "Social", imageSrc: "http://img.b2bpic.net/free-photo/3d-render-low-poly-plexus-design-shallow-depth-field-modern-communication_1048-12682.jpg", imageAlt: "modern digital marketing agency workspace" },
-              { id: "s3", title: "Copywriter", description: "Redacción creativa para captar clientes y potenciar ventas.", tag: "Marketing", imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-posing-outdoors_23-2151038668.jpg", imageAlt: "smiling business professional portrait" },
-              { id: "s4", title: "Audio y Video", description: "Creación de piezas publicitarias impactantes en alta calidad.", tag: "Media", imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-sitting-by-table-cafe-with-laptop-computer-looking-away-while-holding-book-cup-coffee_171337-5594.jpg", imageAlt: "satisfied retail store owner portrait" },
-              { id: "s5", title: "Gestión Contable", description: "Certificación y asesoramiento contable para tu empresa.", tag: "Contable", imageSrc: "http://img.b2bpic.net/free-photo/man-signs-documents-businessman-sitting-table-manager-working-office_1157-42012.jpg", imageAlt: "young ambitious startup founder" },
+              { id: "s3", title: "Copywriter", description: "Redacción creativa para captar clientes y potenciar ventas.", tag: "Marketing", imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-posing-outdoors_23-2151038668.jpg?_wi=1", imageAlt: "smiling business professional portrait" },
+              { id: "s4", title: "Audio y Video", description: "Creación de piezas publicitarias impactantes en alta calidad.", tag: "Media", imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-sitting-by-table-cafe-with-laptop-computer-looking-away-while-holding-book-cup-coffee_171337-5594.jpg?_wi=1", imageAlt: "satisfied retail store owner portrait" },
+              { id: "s5", title: "Gestión Contable", description: "Certificación y asesoramiento contable para tu empresa.", tag: "Contable", imageSrc: "http://img.b2bpic.net/free-photo/man-signs-documents-businessman-sitting-table-manager-working-office_1157-42012.jpg?_wi=1", imageAlt: "young ambitious startup founder" },
             ]}
             title="Nuestros Servicios"
             description="Desde la estrategia hasta la producción creativa."
@@ -117,9 +117,9 @@ export default function LandingPage() {
             textboxLayout="default"
             useInvertedBackground={true}
             testimonials={[
-              { id: "t1", title: "Excelente servicio", quote: "PubliViral transformó nuestra presencia online por completo.", name: "Marco Rossi", role: "Propietario", imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-posing-outdoors_23-2151038668.jpg" },
-              { id: "t2", title: "Muy profesionales", quote: "La experiencia en medios se nota en cada pieza publicitaria.", name: "Giulia Bianchi", role: "Directora", imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-sitting-by-table-cafe-with-laptop-computer-looking-away-while-holding-book-cup-coffee_171337-5594.jpg" },
-              { id: "t3", title: "Resultados rápidos", quote: "El plan Molise Activa es la mejor inversión para nuestra zona.", name: "Luca Verdi", role: "Emprendedor", imageSrc: "http://img.b2bpic.net/free-photo/man-signs-documents-businessman-sitting-table-manager-working-office_1157-42012.jpg" },
+              { id: "t1", title: "Excelente servicio", quote: "PubliViral transformó nuestra presencia online por completo.", name: "Marco Rossi", role: "Propietario", imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-posing-outdoors_23-2151038668.jpg?_wi=2" },
+              { id: "t2", title: "Muy profesionales", quote: "La experiencia en medios se nota en cada pieza publicitaria.", name: "Giulia Bianchi", role: "Directora", imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-sitting-by-table-cafe-with-laptop-computer-looking-away-while-holding-book-cup-coffee_171337-5594.jpg?_wi=2" },
+              { id: "t3", title: "Resultados rápidos", quote: "El plan Molise Activa es la mejor inversión para nuestra zona.", name: "Luca Verdi", role: "Emprendedor", imageSrc: "http://img.b2bpic.net/free-photo/man-signs-documents-businessman-sitting-table-manager-working-office_1157-42012.jpg?_wi=2" },
               { id: "t4", title: "Calidad creativa", quote: "El copywritting es impecable, logramos conectar con nuestra audiencia.", name: "Sofia Neri", role: "Empresaria", imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-having-conversation-with-his-partner-workplace_23-2147899787.jpg" },
               { id: "t5", title: "Recomendados", quote: "Una agencia familiar, cercana y muy efectiva.", name: "Alessandro Romano", role: "Socio", imageSrc: "http://img.b2bpic.net/free-photo/person-expressing-appreciation-their-workmates_23-2149430632.jpg" },
             ]}
